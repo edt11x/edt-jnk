@@ -12,6 +12,10 @@ do
         esac
     fi    
 done
+if [ -e "$HOME/.cargo/env" ]
+then
+    source "$HOME/.cargo/env"
+fi
 
 export GIT_CREDENTIAL_HELPER="store --file ${HOME}/.git-credentials"
 export BB_NUMBER_THREADS=6
